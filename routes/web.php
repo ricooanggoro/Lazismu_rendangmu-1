@@ -34,6 +34,10 @@ Route::get('/Pembayaranberhasil', function () {
     return view('layouts.Pembayaranberhasil');
 });
 
+Route::get('/qurban', function () {
+    return view('layouts.qurban');
+});
+
 Route::get('/home', function () {
     return view('layouts.home');
 });
