@@ -21,6 +21,8 @@ class QurbanController extends Controller
     // POST: simpan data
     public function store(Request $request)
     {
+
+
         $request->validate([
             'nama' => 'required',
             'email' => 'required|email',
